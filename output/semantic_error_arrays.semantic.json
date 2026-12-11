@@ -1,0 +1,390 @@
+{
+  "ok": false,
+  "errors": [
+    {
+      "line": 3,
+      "column": 10,
+      "message": "size of array 'zero' must be positive, found 0",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 12,
+      "column": 10,
+      "message": "index 5 is out of bounds for array 'data' (valid: 0..4)",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 13,
+      "column": 10,
+      "message": "index -1 is out of bounds for array 'data' (valid: 0..4)",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 14,
+      "column": 10,
+      "message": "index 8 is out of bounds for array 'data' (valid: 0..4)",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 15,
+      "column": 10,
+      "message": "array index must be int, found float",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 16,
+      "column": 10,
+      "message": "array index must be int, found bool",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "message": "'i' is not an array and cannot be indexed",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 18,
+      "column": 9,
+      "message": "array 'data' cannot be used without an index",
+      "category": "array",
+      "severity": "error",
+      "length": 4
+    },
+    {
+      "line": 19,
+      "column": 23,
+      "message": "foreach needs an array, 'i' is a variable",
+      "category": "array",
+      "severity": "error",
+      "length": 1
+    }
+  ],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 2,
+      "column": 10,
+      "rule": "array size",
+      "code": "int data[5]",
+      "expected": "constant int > 0",
+      "found": "5",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 3,
+      "column": 10,
+      "rule": "array size",
+      "code": "int zero[0]",
+      "expected": "constant int > 0",
+      "found": "0",
+      "status": "ERROR",
+      "scope": "global"
+    },
+    {
+      "line": 8,
+      "column": 5,
+      "rule": "assignment",
+      "code": "i = 2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 9,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[0]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 9,
+      "column": 10,
+      "rule": "array bounds",
+      "code": "data[0]",
+      "expected": "0..4",
+      "found": "0",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 9,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[0] = 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[4]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 10,
+      "rule": "array bounds",
+      "code": "data[4]",
+      "expected": "0..4",
+      "found": "4",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[4] = 2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 10,
+      "rule": "array bounds",
+      "code": "data[i]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[i] = 3",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[5]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 10,
+      "rule": "array bounds",
+      "code": "data[5]",
+      "expected": "0..4",
+      "found": "5",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[5] = 4",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 10,
+      "rule": "operator -",
+      "code": "-1",
+      "expected": "int or float",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[-1]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 10,
+      "rule": "array bounds",
+      "code": "data[-1]",
+      "expected": "0..4",
+      "found": "-1",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[-1] = 5",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 14,
+      "column": 10,
+      "rule": "operator *",
+      "code": "2 * 4",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 14,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[2 * 4]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 14,
+      "column": 10,
+      "rule": "array bounds",
+      "code": "data[2 * 4]",
+      "expected": "0..4",
+      "found": "8",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 14,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[2 * 4] = 6",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 15,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[1.5]",
+      "expected": "int",
+      "found": "float",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 15,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[1.5] = 7",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 10,
+      "rule": "array index",
+      "code": "data[true]",
+      "expected": "int",
+      "found": "bool",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 5,
+      "rule": "assignment",
+      "code": "data[true] = 8",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "rule": "array access",
+      "code": "i[0]",
+      "expected": "array",
+      "found": "variable",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 9,
+      "rule": "value",
+      "code": "data",
+      "expected": "single value",
+      "found": "int[]",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 23,
+      "rule": "foreach",
+      "code": "foreach (int v in i)",
+      "expected": "array",
+      "found": "variable",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 9,
+      "rule": "print",
+      "code": "print(v)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 19)"
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    {
+      "line": 7,
+      "column": 5,
+      "message": "implicit conversion from int to float in 'float n = count'",
+      "category": "type",
+      "severity": "warning",
+      "length": 1
+    },
+    {
+      "line": 26,
+      "column": 5,
+      "message": "implicit conversion from int to float in 'float total = sumScores()'",
+      "category": "type",
+      "severity": "warning",
+      "length": 1
+    }
+  ],
+  "type_checks": [
+    {
+      "line": 4,
+      "column": 12,
+      "rule": "array size",
+      "code": "int scores[4]",
+      "expected": "constant int > 0",
+      "found": "4",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 7,
+      "column": 5,
+      "rule": "initialization",
+      "code": "float n = count",
+      "expected": "float",
+      "found": "int",
+      "status": "CONVERT",
+      "scope": "global > function mean"
+    },
+    {
+      "line": 8,
+      "column": 12,
+      "rule": "operator /",
+      "code": "total / n",
+      "expected": "int/float operands",
+      "found": "float / float",
+      "status": "OK",
+      "scope": "global > function mean"
+    },
+    {
+      "line": 8,
+      "column": 5,
+      "rule": "return",
+      "code": "return total / n",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function mean"
+    },
+    {
+      "line": 6,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "float mean(float total, int count)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 12,
+      "column": 5,
+      "rule": "initialization",
+      "code": "int sum = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 14,
+      "column": 10,
+      "rule": "assignment",
+      "code": "i = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 14,
+      "column": 17,
+      "rule": "operator <",
+      "code": "i < 4",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 14,
+      "column": 17,
+      "rule": "for condition",
+      "code": "i < 4",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 14,
+      "column": 28,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 14,
+      "column": 24,
+      "rule": "assignment",
+      "code": "i = i + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 15,
+      "column": 28,
+      "rule": "array index",
+      "code": "scores[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function sumScores > for (line 14)"
+    },
+    {
+      "line": 15,
+      "column": 28,
+      "rule": "array bounds",
+      "code": "scores[i]",
+      "expected": "0..3",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function sumScores > for (line 14)"
+    },
+    {
+      "line": 15,
+      "column": 15,
+      "rule": "operator +",
+      "code": "sum + scores[i]",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function sumScores > for (line 14)"
+    },
+    {
+      "line": 15,
+      "column": 9,
+      "rule": "assignment",
+      "code": "sum = sum + scores[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function sumScores > for (line 14)"
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "rule": "return",
+      "code": "return sum",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function sumScores"
+    },
+    {
+      "line": 11,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int sumScores()",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 21,
+      "column": 12,
+      "rule": "array index",
+      "code": "scores[0]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 21,
+      "column": 12,
+      "rule": "array bounds",
+      "code": "scores[0]",
+      "expected": "0..3",
+      "found": "0",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 21,
+      "column": 5,
+      "rule": "assignment",
+      "code": "scores[0] = 18",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 22,
+      "column": 12,
+      "rule": "array index",
+      "code": "scores[1]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 22,
+      "column": 12,
+      "rule": "array bounds",
+      "code": "scores[1]",
+      "expected": "0..3",
+      "found": "1",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 22,
+      "column": 5,
+      "rule": "assignment",
+      "code": "scores[1] = 15",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 23,
+      "column": 12,
+      "rule": "array index",
+      "code": "scores[2]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 23,
+      "column": 12,
+      "rule": "array bounds",
+      "code": "scores[2]",
+      "expected": "0..3",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 23,
+      "column": 5,
+      "rule": "assignment",
+      "code": "scores[2] = 20",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 24,
+      "column": 12,
+      "rule": "array index",
+      "code": "scores[3]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 24,
+      "column": 12,
+      "rule": "array bounds",
+      "code": "scores[3]",
+      "expected": "0..3",
+      "found": "3",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 24,
+      "column": 5,
+      "rule": "assignment",
+      "code": "scores[3] = 17",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 26,
+      "column": 19,
+      "rule": "argument count",
+      "code": "sumScores()",
+      "expected": "0",
+      "found": "0",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 26,
+      "column": 5,
+      "rule": "initialization",
+      "code": "float total = sumScores()",
+      "expected": "float",
+      "found": "int",
+      "status": "CONVERT",
+      "scope": "global > function main"
+    },
+    {
+      "line": 27,
+      "column": 15,
+      "rule": "argument count",
+      "code": "mean(total, 4)",
+      "expected": "2",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 27,
+      "column": 20,
+      "rule": "argument 1 of mean",
+      "code": "total",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 27,
+      "column": 27,
+      "rule": "argument 2 of mean",
+      "code": "4",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 27,
+      "column": 5,
+      "rule": "assignment",
+      "code": "average = mean(total, 4)",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 29,
+      "column": 19,
+      "rule": "operator >=",
+      "code": "average >= 10",
+      "expected": "two numbers or two chars",
+      "found": "float >= int",
+      "status": "CONVERT",
+      "scope": "global > function main"
+    },
+    {
+      "line": 29,
+      "column": 38,
+      "rule": "operator ==",
+      "code": "total == 0",
+      "expected": "two operands of comparable type",
+      "found": "float == int",
+      "status": "CONVERT",
+      "scope": "global > function main"
+    },
+    {
+      "line": 29,
+      "column": 36,
+      "rule": "operator !",
+      "code": "!(total == 0)",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 29,
+      "column": 19,
+      "rule": "operator &&",
+      "code": "average >= 10 && !(total == 0)",
+      "expected": "bool and bool",
+      "found": "bool && bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 29,
+      "column": 5,
+      "rule": "initialization",
+      "code": "bool passed = average >= 10 && !(total == 0)",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 30,
+      "column": 9,
+      "rule": "if condition",
+      "code": "passed",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 31,
+      "column": 9,
+      "rule": "initialization",
+      "code": "string average = \"passed\"",
+      "expected": "string",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main > if (line 30)"
+    },
+    {
+      "line": 32,
+      "column": 9,
+      "rule": "print",
+      "code": "print(average)",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main > if (line 30)"
+    },
+    {
+      "line": 34,
+      "column": 9,
+      "rule": "initialization",
+      "code": "char grade = 'F'",
+      "expected": "char",
+      "found": "char",
+      "status": "OK",
+      "scope": "global > function main > else (line 33)"
+    },
+    {
+      "line": 35,
+      "column": 9,
+      "rule": "print",
+      "code": "print(grade)",
+      "expected": "any single value",
+      "found": "char",
+      "status": "OK",
+      "scope": "global > function main > else (line 33)"
+    },
+    {
+      "line": 37,
+      "column": 11,
+      "rule": "operator +",
+      "code": "average + 1",
+      "expected": "int/float operands",
+      "found": "float + int",
+      "status": "CONVERT",
+      "scope": "global > function main"
+    },
+    {
+      "line": 37,
+      "column": 5,
+      "rule": "print",
+      "code": "print(average + 1)",
+      "expected": "any single value",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    }
+  ]
+}

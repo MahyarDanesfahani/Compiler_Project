@@ -1,0 +1,80 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "data",
+      "kind": "array",
+      "type": "int",
+      "line": 2,
+      "column": 1,
+      "uses": 9,
+      "size": 5
+    },
+    {
+      "name": "zero",
+      "kind": "array",
+      "type": "int",
+      "line": 3,
+      "column": 1,
+      "uses": 0,
+      "size": null
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 5,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 5,
+      "symbols": [
+        {
+          "name": "i",
+          "kind": "variable",
+          "type": "int",
+          "line": 6,
+          "column": 5,
+          "uses": 5
+        },
+        {
+          "name": "f",
+          "kind": "variable",
+          "type": "float",
+          "line": 7,
+          "column": 5,
+          "uses": 0
+        }
+      ],
+      "children": [
+        {
+          "scope": "foreach (line 19)",
+          "kind": "block",
+          "level": 2,
+          "line": 19,
+          "symbols": [
+            {
+              "name": "v",
+              "kind": "variable",
+              "type": "int",
+              "line": 19,
+              "column": 5,
+              "uses": 1
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

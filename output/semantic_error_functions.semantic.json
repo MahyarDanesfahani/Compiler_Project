@@ -1,0 +1,414 @@
+{
+  "ok": false,
+  "errors": [
+    {
+      "line": 10,
+      "column": 1,
+      "message": "function 'broken' must return int on every path",
+      "category": "function",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "message": "void function 'show' cannot return a value",
+      "category": "function",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 21,
+      "column": 5,
+      "message": "function 'flag' must return a bool value",
+      "category": "function",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 25,
+      "column": 5,
+      "message": "cannot return from 'wrong': expected int, found float",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 31,
+      "column": 9,
+      "message": "function 'add' takes 2 argument(s), 1 given",
+      "category": "function",
+      "severity": "error",
+      "length": 3
+    },
+    {
+      "line": 32,
+      "column": 9,
+      "message": "function 'add' takes 2 argument(s), 3 given",
+      "category": "function",
+      "severity": "error",
+      "length": 3
+    },
+    {
+      "line": 33,
+      "column": 16,
+      "message": "argument 2 of 'add' (parameter 'b') must be int, found bool",
+      "category": "function",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 34,
+      "column": 14,
+      "message": "argument 1 of 'half' (parameter 'x') must be float, found int",
+      "category": "function",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 35,
+      "column": 9,
+      "message": "'show()' returns void and has no value",
+      "category": "function",
+      "severity": "error",
+      "length": 4
+    },
+    {
+      "line": 36,
+      "column": 9,
+      "message": "'x' is a variable, not a function",
+      "category": "function",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 37,
+      "column": 9,
+      "message": "'add' is a function; call it with ()",
+      "category": "function",
+      "severity": "error",
+      "length": 3
+    },
+    {
+      "line": 38,
+      "column": 5,
+      "message": "function 'missing' is not declared",
+      "category": "scope",
+      "severity": "error",
+      "length": 7
+    }
+  ],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 3,
+      "column": 12,
+      "rule": "operator +",
+      "code": "a + b",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function add"
+    },
+    {
+      "line": 3,
+      "column": 5,
+      "rule": "return",
+      "code": "return a + b",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function add"
+    },
+    {
+      "line": 2,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int add(int a, int b)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 7,
+      "column": 12,
+      "rule": "operator /",
+      "code": "x / 2.0",
+      "expected": "int/float operands",
+      "found": "float / float",
+      "status": "OK",
+      "scope": "global > function half"
+    },
+    {
+      "line": 7,
+      "column": 5,
+      "rule": "return",
+      "code": "return x / 2.0",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function half"
+    },
+    {
+      "line": 6,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "float half(float x)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 11,
+      "column": 9,
+      "rule": "operator >",
+      "code": "n > 0",
+      "expected": "two numbers or two chars",
+      "found": "int > int",
+      "status": "OK",
+      "scope": "global > function broken"
+    },
+    {
+      "line": 11,
+      "column": 9,
+      "rule": "if condition",
+      "code": "n > 0",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function broken"
+    },
+    {
+      "line": 12,
+      "column": 9,
+      "rule": "return",
+      "code": "return 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function broken > if (line 11)"
+    },
+    {
+      "line": 10,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int broken(int n)",
+      "expected": "return on every path",
+      "found": "no",
+      "status": "ERROR",
+      "scope": "global"
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "rule": "return",
+      "code": "return 5",
+      "expected": "void",
+      "found": "int",
+      "status": "ERROR",
+      "scope": "global > function show"
+    },
+    {
+      "line": 21,
+      "column": 5,
+      "rule": "return",
+      "code": "return",
+      "expected": "bool",
+      "found": "void",
+      "status": "ERROR",
+      "scope": "global > function flag"
+    },
+    {
+      "line": 20,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "bool flag()",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 25,
+      "column": 5,
+      "rule": "return",
+      "code": "return 2.5",
+      "expected": "int",
+      "found": "float",
+      "status": "ERROR",
+      "scope": "global > function wrong"
+    },
+    {
+      "line": 24,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int wrong()",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 31,
+      "column": 9,
+      "rule": "argument count",
+      "code": "add(1)",
+      "expected": "2",
+      "found": "1",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 31,
+      "column": 13,
+      "rule": "argument 1 of add",
+      "code": "1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 31,
+      "column": 5,
+      "rule": "assignment",
+      "code": "x = add(1)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 32,
+      "column": 9,
+      "rule": "argument count",
+      "code": "add(1, 2, 3)",
+      "expected": "2",
+      "found": "3",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 32,
+      "column": 13,
+      "rule": "argument 1 of add",
+      "code": "1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 32,
+      "column": 16,
+      "rule": "argument 2 of add",
+      "code": "2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 32,
+      "column": 5,
+      "rule": "assignment",
+      "code": "x = add(1, 2, 3)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 33,
+      "column": 9,
+      "rule": "argument count",
+      "code": "add(1, true)",
+      "expected": "2",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 33,
+      "column": 13,
+      "rule": "argument 1 of add",
+      "code": "1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 33,
+      "column": 16,
+      "rule": "argument 2 of add",
+      "code": "true",
+      "expected": "int",
+      "found": "bool",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 33,
+      "column": 5,
+      "rule": "assignment",
+      "code": "x = add(1, true)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 34,
+      "column": 9,
+      "rule": "argument count",
+      "code": "half(4)",
+      "expected": "1",
+      "found": "1",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 34,
+      "column": 14,
+      "rule": "argument 1 of half",
+      "code": "4",
+      "expected": "float",
+      "found": "int",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 34,
+      "column": 5,
+      "rule": "assignment",
+      "code": "y = half(4)",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 35,
+      "column": 9,
+      "rule": "argument count",
+      "code": "show()",
+      "expected": "0",
+      "found": "0",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 35,
+      "column": 9,
+      "rule": "value",
+      "code": "show()",
+      "expected": "single value",
+      "found": "void",
+      "status": "ERROR",
+      "scope": "global > function main"
+    }
+  ]
+}

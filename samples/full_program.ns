@@ -1,0 +1,54 @@
+// A larger program: prime numbers and a small statistics helper
+int limit;
+int primes[50];
+int found;
+
+func bool isPrime(int n) {
+    if (n < 2) {
+        return false;
+    }
+    int d;
+    for (d = 2; d * d <= n; d = d + 1) {
+        if (n % d == 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+func int max(int a, int b) {
+    if (a > b) {
+        return a;
+    } else {
+        return b;
+    }
+}
+
+func collect(int upTo) {
+    int n;
+    found = 0;
+    for (n = 2; n <= upTo; n = n + 1) {
+        if (isPrime(n)) {
+            primes[found] = n;
+            found = found + 1;
+        }
+    }
+}
+
+func main() {
+    print("Enter a limit:");
+    input(limit);
+    collect(limit);
+    int best;
+    best = 0;
+    foreach (int p in primes) {
+        best = max(best, p);
+    }
+    print("largest prime found:");
+    print(best);
+    {
+        int scoped;
+        scoped = found;
+        print(scoped);
+    }
+}

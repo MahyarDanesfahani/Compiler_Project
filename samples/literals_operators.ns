@@ -1,0 +1,22 @@
+/* Every literal type and every operator,
+   with comments of both kinds being ignored */
+func main() {
+    int decimal = 42;
+    int hex = 0xFF;
+    float pi = 3.14;
+    float big = 1.5e+3;
+    float small = 2.0E-4;
+    bool yes = true;
+    bool no = false;
+    char letter = 'A';
+    char newline = '\n';
+    string text = "tab:\t quote:\" done";
+
+    int a;
+    a = 1 + 2 * 3 - 4 / 2 % 3;       // precedence: * / % before + -
+    a = -(a + 1) * 2;
+    bool b;
+    b = !yes || no && (a >= 1) == true;
+    b = a != 3 && a < 10 || a > 20 && a <= 30;
+    b = !(a == 1);
+}

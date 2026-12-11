@@ -1,0 +1,76 @@
+{
+  "ok": false,
+  "errors": [
+    {
+      "line": 3,
+      "column": 1,
+      "message": "'total' is already declared in this scope (first declared at line 2)",
+      "category": "scope",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 6,
+      "column": 5,
+      "message": "variable 'count' is not declared",
+      "category": "scope",
+      "severity": "error",
+      "length": 5
+    },
+    {
+      "line": 12,
+      "column": 11,
+      "message": "variable 'inner' is not declared",
+      "category": "scope",
+      "severity": "error",
+      "length": 5
+    },
+    {
+      "line": 13,
+      "column": 5,
+      "message": "function 'helper' is not declared (it is declared later, at line 17; declare it before use)",
+      "category": "scope",
+      "severity": "error",
+      "length": 6
+    },
+    {
+      "line": 14,
+      "column": 5,
+      "message": "'break' is only allowed inside a loop",
+      "category": "flow",
+      "severity": "error",
+      "length": 5
+    },
+    {
+      "line": 19,
+      "column": 5,
+      "message": "'a' is already declared in this scope (first declared at line 18)",
+      "category": "scope",
+      "severity": "error",
+      "length": 1
+    }
+  ],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 8,
+      "column": 9,
+      "rule": "if condition",
+      "code": "true",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 9,
+      "rule": "assignment",
+      "code": "inner = 2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > if (line 8)"
+    }
+  ]
+}

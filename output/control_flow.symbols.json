@@ -1,0 +1,102 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 2,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 2,
+      "symbols": [
+        {
+          "name": "score",
+          "kind": "variable",
+          "type": "int",
+          "line": 3,
+          "column": 5,
+          "uses": 4
+        },
+        {
+          "name": "i",
+          "kind": "variable",
+          "type": "int",
+          "line": 16,
+          "column": 5,
+          "uses": 7
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 6)",
+          "kind": "block",
+          "level": 2,
+          "line": 6,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "elif (line 8)",
+          "kind": "block",
+          "level": 2,
+          "line": 8,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "elif (line 10)",
+          "kind": "block",
+          "level": 2,
+          "line": 10,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "else (line 12)",
+          "kind": "block",
+          "level": 2,
+          "line": 12,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "while (line 18)",
+          "kind": "block",
+          "level": 2,
+          "line": 18,
+          "symbols": [],
+          "children": [
+            {
+              "scope": "if (line 20)",
+              "kind": "block",
+              "level": 3,
+              "line": 20,
+              "symbols": [],
+              "children": []
+            },
+            {
+              "scope": "if (line 23)",
+              "kind": "block",
+              "level": 3,
+              "line": 23,
+              "symbols": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

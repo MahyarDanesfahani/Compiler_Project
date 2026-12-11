@@ -1,0 +1,88 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "total",
+      "kind": "variable",
+      "type": "int",
+      "line": 2,
+      "column": 1,
+      "uses": 0
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 5,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    },
+    {
+      "name": "helper",
+      "kind": "function",
+      "type": "void",
+      "line": 17,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 5,
+      "symbols": [
+        {
+          "name": "count",
+          "kind": "variable",
+          "type": "int",
+          "line": 7,
+          "column": 5,
+          "uses": 0
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 8)",
+          "kind": "block",
+          "level": 2,
+          "line": 8,
+          "symbols": [
+            {
+              "name": "inner",
+              "kind": "variable",
+              "type": "int",
+              "line": 9,
+              "column": 9,
+              "uses": 1
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "scope": "function helper",
+      "kind": "function",
+      "level": 1,
+      "line": 17,
+      "symbols": [
+        {
+          "name": "a",
+          "kind": "variable",
+          "type": "int",
+          "line": 18,
+          "column": 5,
+          "uses": 0
+        }
+      ],
+      "children": []
+    }
+  ]
+}

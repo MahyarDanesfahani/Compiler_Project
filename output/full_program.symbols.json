@@ -1,0 +1,278 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "limit",
+      "kind": "variable",
+      "type": "int",
+      "line": 2,
+      "column": 1,
+      "uses": 2
+    },
+    {
+      "name": "primes",
+      "kind": "array",
+      "type": "int",
+      "line": 3,
+      "column": 1,
+      "uses": 2,
+      "size": 50
+    },
+    {
+      "name": "found",
+      "kind": "variable",
+      "type": "int",
+      "line": 4,
+      "column": 1,
+      "uses": 5
+    },
+    {
+      "name": "isPrime",
+      "kind": "function",
+      "type": "bool",
+      "line": 6,
+      "column": 1,
+      "uses": 1,
+      "parameters": [
+        {
+          "type": "int",
+          "name": "n"
+        }
+      ]
+    },
+    {
+      "name": "max",
+      "kind": "function",
+      "type": "int",
+      "line": 19,
+      "column": 1,
+      "uses": 1,
+      "parameters": [
+        {
+          "type": "int",
+          "name": "a"
+        },
+        {
+          "type": "int",
+          "name": "b"
+        }
+      ]
+    },
+    {
+      "name": "collect",
+      "kind": "function",
+      "type": "void",
+      "line": 27,
+      "column": 1,
+      "uses": 1,
+      "parameters": [
+        {
+          "type": "int",
+          "name": "upTo"
+        }
+      ]
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 38,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function isPrime",
+      "kind": "function",
+      "level": 1,
+      "line": 6,
+      "symbols": [
+        {
+          "name": "n",
+          "kind": "parameter",
+          "type": "int",
+          "line": 6,
+          "column": 19,
+          "uses": 3
+        },
+        {
+          "name": "d",
+          "kind": "variable",
+          "type": "int",
+          "line": 10,
+          "column": 5,
+          "uses": 6
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 7)",
+          "kind": "block",
+          "level": 2,
+          "line": 7,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "for (line 11)",
+          "kind": "block",
+          "level": 2,
+          "line": 11,
+          "symbols": [],
+          "children": [
+            {
+              "scope": "if (line 12)",
+              "kind": "block",
+              "level": 3,
+              "line": 12,
+              "symbols": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "function max",
+      "kind": "function",
+      "level": 1,
+      "line": 19,
+      "symbols": [
+        {
+          "name": "a",
+          "kind": "parameter",
+          "type": "int",
+          "line": 19,
+          "column": 14,
+          "uses": 2
+        },
+        {
+          "name": "b",
+          "kind": "parameter",
+          "type": "int",
+          "line": 19,
+          "column": 21,
+          "uses": 2
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 20)",
+          "kind": "block",
+          "level": 2,
+          "line": 20,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "else (line 22)",
+          "kind": "block",
+          "level": 2,
+          "line": 22,
+          "symbols": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "scope": "function collect",
+      "kind": "function",
+      "level": 1,
+      "line": 27,
+      "symbols": [
+        {
+          "name": "upTo",
+          "kind": "parameter",
+          "type": "int",
+          "line": 27,
+          "column": 14,
+          "uses": 1
+        },
+        {
+          "name": "n",
+          "kind": "variable",
+          "type": "int",
+          "line": 28,
+          "column": 5,
+          "uses": 6
+        }
+      ],
+      "children": [
+        {
+          "scope": "for (line 30)",
+          "kind": "block",
+          "level": 2,
+          "line": 30,
+          "symbols": [],
+          "children": [
+            {
+              "scope": "if (line 31)",
+              "kind": "block",
+              "level": 3,
+              "line": 31,
+              "symbols": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 38,
+      "symbols": [
+        {
+          "name": "best",
+          "kind": "variable",
+          "type": "int",
+          "line": 42,
+          "column": 5,
+          "uses": 4
+        }
+      ],
+      "children": [
+        {
+          "scope": "foreach (line 44)",
+          "kind": "block",
+          "level": 2,
+          "line": 44,
+          "symbols": [
+            {
+              "name": "p",
+              "kind": "variable",
+              "type": "int",
+              "line": 44,
+              "column": 5,
+              "uses": 1
+            }
+          ],
+          "children": []
+        },
+        {
+          "scope": "block (line 49)",
+          "kind": "block",
+          "level": 2,
+          "line": 49,
+          "symbols": [
+            {
+              "name": "scoped",
+              "kind": "variable",
+              "type": "int",
+              "line": 50,
+              "column": 9,
+              "uses": 2
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

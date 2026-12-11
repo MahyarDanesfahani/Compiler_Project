@@ -1,0 +1,107 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 4,
+      "column": 13,
+      "rule": "array size",
+      "code": "int numbers[10]",
+      "expected": "constant int > 0",
+      "found": "10",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 9,
+      "column": 5,
+      "rule": "assignment",
+      "code": "count = 10",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 5,
+      "rule": "assignment",
+      "code": "rate = 2.5",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 5,
+      "rule": "assignment",
+      "code": "ready = true",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 5,
+      "rule": "assignment",
+      "code": "title = \"NovaScript+\"",
+      "expected": "string",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 17,
+      "rule": "operator *",
+      "code": "count * 2",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 17,
+      "rule": "operator +",
+      "code": "count * 2 + 5",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 5,
+      "rule": "initialization",
+      "code": "int total = count * 2 + 5",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 14,
+      "column": 5,
+      "rule": "print",
+      "code": "print(total)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 15,
+      "column": 5,
+      "rule": "print",
+      "code": "print(title)",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main"
+    }
+  ]
+}

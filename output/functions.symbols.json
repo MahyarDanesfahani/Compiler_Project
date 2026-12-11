@@ -1,0 +1,179 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "add",
+      "kind": "function",
+      "type": "int",
+      "line": 2,
+      "column": 1,
+      "uses": 2,
+      "parameters": [
+        {
+          "type": "int",
+          "name": "a"
+        },
+        {
+          "type": "int",
+          "name": "b"
+        }
+      ]
+    },
+    {
+      "name": "average",
+      "kind": "function",
+      "type": "float",
+      "line": 6,
+      "column": 1,
+      "uses": 1,
+      "parameters": [
+        {
+          "type": "int",
+          "name": "a"
+        },
+        {
+          "type": "int",
+          "name": "b"
+        }
+      ]
+    },
+    {
+      "name": "factorial",
+      "kind": "function",
+      "type": "int",
+      "line": 10,
+      "column": 1,
+      "uses": 2,
+      "parameters": [
+        {
+          "type": "int",
+          "name": "n"
+        }
+      ]
+    },
+    {
+      "name": "greet",
+      "kind": "function",
+      "type": "void",
+      "line": 17,
+      "column": 1,
+      "uses": 1,
+      "parameters": []
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 21,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function add",
+      "kind": "function",
+      "level": 1,
+      "line": 2,
+      "symbols": [
+        {
+          "name": "a",
+          "kind": "parameter",
+          "type": "int",
+          "line": 2,
+          "column": 14,
+          "uses": 1
+        },
+        {
+          "name": "b",
+          "kind": "parameter",
+          "type": "int",
+          "line": 2,
+          "column": 21,
+          "uses": 1
+        }
+      ],
+      "children": []
+    },
+    {
+      "scope": "function average",
+      "kind": "function",
+      "level": 1,
+      "line": 6,
+      "symbols": [
+        {
+          "name": "a",
+          "kind": "parameter",
+          "type": "int",
+          "line": 6,
+          "column": 20,
+          "uses": 1
+        },
+        {
+          "name": "b",
+          "kind": "parameter",
+          "type": "int",
+          "line": 6,
+          "column": 27,
+          "uses": 1
+        }
+      ],
+      "children": []
+    },
+    {
+      "scope": "function factorial",
+      "kind": "function",
+      "level": 1,
+      "line": 10,
+      "symbols": [
+        {
+          "name": "n",
+          "kind": "parameter",
+          "type": "int",
+          "line": 10,
+          "column": 20,
+          "uses": 3
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 11)",
+          "kind": "block",
+          "level": 2,
+          "line": 11,
+          "symbols": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "scope": "function greet",
+      "kind": "function",
+      "level": 1,
+      "line": 17,
+      "symbols": [],
+      "children": []
+    },
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 21,
+      "symbols": [
+        {
+          "name": "x",
+          "kind": "variable",
+          "type": "int",
+          "line": 22,
+          "column": 5,
+          "uses": 2
+        }
+      ],
+      "children": []
+    }
+  ]
+}

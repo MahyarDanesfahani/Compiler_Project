@@ -1,0 +1,305 @@
+{
+  "type": "Program",
+  "declarations": [
+    {
+      "type": "FunctionDeclaration",
+      "name": "main",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "score",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "InputStatement",
+            "target": {
+              "type": "Identifier",
+              "name": "score",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "IfStatement",
+            "condition": {
+              "type": "BinaryExpression",
+              "operator": ">=",
+              "left": {
+                "type": "Identifier",
+                "name": "score",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 90,
+                "raw": "90",
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "then_block": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "PrintStatement",
+                  "expression": {
+                    "type": "Literal",
+                    "literal_type": "string",
+                    "value": "A",
+                    "raw": "\"A\"",
+                    "inferred_type": "string"
+                  }
+                }
+              ]
+            },
+            "elif_branches": [
+              {
+                "type": "ElifBranch",
+                "condition": {
+                  "type": "BinaryExpression",
+                  "operator": ">=",
+                  "left": {
+                    "type": "Identifier",
+                    "name": "score",
+                    "inferred_type": "int"
+                  },
+                  "right": {
+                    "type": "Literal",
+                    "literal_type": "int",
+                    "value": 80,
+                    "raw": "80",
+                    "inferred_type": "int"
+                  },
+                  "inferred_type": "bool"
+                },
+                "body": {
+                  "type": "Block",
+                  "statements": [
+                    {
+                      "type": "PrintStatement",
+                      "expression": {
+                        "type": "Literal",
+                        "literal_type": "string",
+                        "value": "B",
+                        "raw": "\"B\"",
+                        "inferred_type": "string"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "ElifBranch",
+                "condition": {
+                  "type": "BinaryExpression",
+                  "operator": ">=",
+                  "left": {
+                    "type": "Identifier",
+                    "name": "score",
+                    "inferred_type": "int"
+                  },
+                  "right": {
+                    "type": "Literal",
+                    "literal_type": "int",
+                    "value": 70,
+                    "raw": "70",
+                    "inferred_type": "int"
+                  },
+                  "inferred_type": "bool"
+                },
+                "body": {
+                  "type": "Block",
+                  "statements": [
+                    {
+                      "type": "PrintStatement",
+                      "expression": {
+                        "type": "Literal",
+                        "literal_type": "string",
+                        "value": "C",
+                        "raw": "\"C\"",
+                        "inferred_type": "string"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "else_block": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "PrintStatement",
+                  "expression": {
+                    "type": "Literal",
+                    "literal_type": "string",
+                    "value": "F",
+                    "raw": "\"F\"",
+                    "inferred_type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "i",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "i",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 0,
+              "raw": "0",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "WhileStatement",
+            "condition": {
+              "type": "BinaryExpression",
+              "operator": "<",
+              "left": {
+                "type": "Identifier",
+                "name": "i",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 100,
+                "raw": "100",
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "body": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "Assignment",
+                  "target": {
+                    "type": "Identifier",
+                    "name": "i",
+                    "inferred_type": "int"
+                  },
+                  "value": {
+                    "type": "BinaryExpression",
+                    "operator": "+",
+                    "left": {
+                      "type": "Identifier",
+                      "name": "i",
+                      "inferred_type": "int"
+                    },
+                    "right": {
+                      "type": "Literal",
+                      "literal_type": "int",
+                      "value": 1,
+                      "raw": "1",
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                },
+                {
+                  "type": "IfStatement",
+                  "condition": {
+                    "type": "BinaryExpression",
+                    "operator": "==",
+                    "left": {
+                      "type": "BinaryExpression",
+                      "operator": "%",
+                      "left": {
+                        "type": "Identifier",
+                        "name": "i",
+                        "inferred_type": "int"
+                      },
+                      "right": {
+                        "type": "Literal",
+                        "literal_type": "int",
+                        "value": 2,
+                        "raw": "2",
+                        "inferred_type": "int"
+                      },
+                      "inferred_type": "int"
+                    },
+                    "right": {
+                      "type": "Literal",
+                      "literal_type": "int",
+                      "value": 0,
+                      "raw": "0",
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "bool"
+                  },
+                  "then_block": {
+                    "type": "Block",
+                    "statements": [
+                      {
+                        "type": "ContinueStatement"
+                      }
+                    ]
+                  },
+                  "elif_branches": [],
+                  "else_block": null
+                },
+                {
+                  "type": "IfStatement",
+                  "condition": {
+                    "type": "BinaryExpression",
+                    "operator": ">",
+                    "left": {
+                      "type": "Identifier",
+                      "name": "i",
+                      "inferred_type": "int"
+                    },
+                    "right": {
+                      "type": "Literal",
+                      "literal_type": "int",
+                      "value": 15,
+                      "raw": "15",
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "bool"
+                  },
+                  "then_block": {
+                    "type": "Block",
+                    "statements": [
+                      {
+                        "type": "BreakStatement"
+                      }
+                    ]
+                  },
+                  "elif_branches": [],
+                  "else_block": null
+                },
+                {
+                  "type": "PrintStatement",
+                  "expression": {
+                    "type": "Identifier",
+                    "name": "i",
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 3,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 3,
+      "symbols": [
+        {
+          "name": "decimal",
+          "kind": "variable",
+          "type": "int",
+          "line": 4,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "hex",
+          "kind": "variable",
+          "type": "int",
+          "line": 5,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "pi",
+          "kind": "variable",
+          "type": "float",
+          "line": 6,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "big",
+          "kind": "variable",
+          "type": "float",
+          "line": 7,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "small",
+          "kind": "variable",
+          "type": "float",
+          "line": 8,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "yes",
+          "kind": "variable",
+          "type": "bool",
+          "line": 9,
+          "column": 5,
+          "uses": 1
+        },
+        {
+          "name": "no",
+          "kind": "variable",
+          "type": "bool",
+          "line": 10,
+          "column": 5,
+          "uses": 1
+        },
+        {
+          "name": "letter",
+          "kind": "variable",
+          "type": "char",
+          "line": 11,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "newline",
+          "kind": "variable",
+          "type": "char",
+          "line": 12,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "text",
+          "kind": "variable",
+          "type": "string",
+          "line": 13,
+          "column": 5,
+          "uses": 0
+        },
+        {
+          "name": "a",
+          "kind": "variable",
+          "type": "int",
+          "line": 15,
+          "column": 5,
+          "uses": 9
+        },
+        {
+          "name": "b",
+          "kind": "variable",
+          "type": "bool",
+          "line": 18,
+          "column": 5,
+          "uses": 3
+        }
+      ],
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "average",
+      "kind": "variable",
+      "type": "float",
+      "line": 3,
+      "column": 1,
+      "uses": 3
+    },
+    {
+      "name": "scores",
+      "kind": "array",
+      "type": "int",
+      "line": 4,
+      "column": 1,
+      "uses": 5,
+      "size": 4
+    },
+    {
+      "name": "mean",
+      "kind": "function",
+      "type": "float",
+      "line": 6,
+      "column": 1,
+      "uses": 1,
+      "parameters": [
+        {
+          "type": "float",
+          "name": "total"
+        },
+        {
+          "type": "int",
+          "name": "count"
+        }
+      ]
+    },
+    {
+      "name": "sumScores",
+      "kind": "function",
+      "type": "int",
+      "line": 11,
+      "column": 1,
+      "uses": 1,
+      "parameters": []
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 20,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function mean",
+      "kind": "function",
+      "level": 1,
+      "line": 6,
+      "symbols": [
+        {
+          "name": "total",
+          "kind": "parameter",
+          "type": "float",
+          "line": 6,
+          "column": 17,
+          "uses": 1
+        },
+        {
+          "name": "count",
+          "kind": "parameter",
+          "type": "int",
+          "line": 6,
+          "column": 30,
+          "uses": 1
+        },
+        {
+          "name": "n",
+          "kind": "variable",
+          "type": "float",
+          "line": 7,
+          "column": 5,
+          "uses": 1
+        }
+      ],
+      "children": []
+    },
+    {
+      "scope": "function sumScores",
+      "kind": "function",
+      "level": 1,
+      "line": 11,
+      "symbols": [
+        {
+          "name": "sum",
+          "kind": "variable",
+          "type": "int",
+          "line": 12,
+          "column": 5,
+          "uses": 3
+        },
+        {
+          "name": "i",
+          "kind": "variable",
+          "type": "int",
+          "line": 13,
+          "column": 5,
+          "uses": 5
+        }
+      ],
+      "children": [
+        {
+          "scope": "for (line 14)",
+          "kind": "block",
+          "level": 2,
+          "line": 14,
+          "symbols": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 20,
+      "symbols": [
+        {
+          "name": "total",
+          "kind": "variable",
+          "type": "float",
+          "line": 26,
+          "column": 5,
+          "uses": 2
+        },
+        {
+          "name": "passed",
+          "kind": "variable",
+          "type": "bool",
+          "line": 29,
+          "column": 5,
+          "uses": 1
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 30)",
+          "kind": "block",
+          "level": 2,
+          "line": 30,
+          "symbols": [
+            {
+              "name": "average",
+              "kind": "variable",
+              "type": "string",
+              "line": 31,
+              "column": 9,
+              "uses": 1
+            }
+          ],
+          "children": []
+        },
+        {
+          "scope": "else (line 33)",
+          "kind": "block",
+          "level": 2,
+          "line": 33,
+          "symbols": [
+            {
+              "name": "grade",
+              "kind": "variable",
+              "type": "char",
+              "line": 34,
+              "column": 9,
+              "uses": 1
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

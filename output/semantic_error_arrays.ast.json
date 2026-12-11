@@ -1,0 +1,320 @@
+{
+  "type": "Program",
+  "declarations": [
+    {
+      "type": "VariableDeclaration",
+      "var_type": "int",
+      "name": "data",
+      "array_size": {
+        "type": "Literal",
+        "literal_type": "int",
+        "value": 5,
+        "raw": "5",
+        "inferred_type": "int"
+      },
+      "initializer": null
+    },
+    {
+      "type": "VariableDeclaration",
+      "var_type": "int",
+      "name": "zero",
+      "array_size": {
+        "type": "Literal",
+        "literal_type": "int",
+        "value": 0,
+        "raw": "0",
+        "inferred_type": "int"
+      },
+      "initializer": null
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "main",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "i",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "float",
+            "name": "f",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "i",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 2,
+              "raw": "2",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 0,
+                "raw": "0",
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 1,
+              "raw": "1",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 4,
+                "raw": "4",
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 2,
+              "raw": "2",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "Identifier",
+                "name": "i",
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 3,
+              "raw": "3",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 5,
+                "raw": "5",
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 4,
+              "raw": "4",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "operand": {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 1,
+                  "raw": "1",
+                  "inferred_type": "int"
+                },
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 5,
+              "raw": "5",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "BinaryExpression",
+                "operator": "*",
+                "left": {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 2,
+                  "raw": "2",
+                  "inferred_type": "int"
+                },
+                "right": {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 4,
+                  "raw": "4",
+                  "inferred_type": "int"
+                },
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 6,
+              "raw": "6",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "Literal",
+                "literal_type": "float",
+                "value": 1.5,
+                "raw": "1.5",
+                "inferred_type": "float"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 7,
+              "raw": "7",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "data",
+              "index": {
+                "type": "Literal",
+                "literal_type": "bool",
+                "value": true,
+                "raw": "true",
+                "inferred_type": "bool"
+              },
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 8,
+              "raw": "8",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "ArrayAccess",
+              "name": "i",
+              "index": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 0,
+                "raw": "0",
+                "inferred_type": "int"
+              },
+              "inferred_type": "error"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 9,
+              "raw": "9",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "i",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Identifier",
+              "name": "data",
+              "inferred_type": "int[]"
+            }
+          },
+          {
+            "type": "ForeachStatement",
+            "item_type": "int",
+            "variable": "v",
+            "collection": {
+              "type": "Identifier",
+              "name": "i",
+              "inferred_type": "int"
+            },
+            "body": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "PrintStatement",
+                  "expression": {
+                    "type": "Identifier",
+                    "name": "v",
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

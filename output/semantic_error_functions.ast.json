@@ -1,0 +1,385 @@
+{
+  "type": "Program",
+  "declarations": [
+    {
+      "type": "FunctionDeclaration",
+      "name": "add",
+      "return_type": "int",
+      "parameters": [
+        {
+          "type": "Parameter",
+          "param_type": "int",
+          "name": "a"
+        },
+        {
+          "type": "Parameter",
+          "param_type": "int",
+          "name": "b"
+        }
+      ],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "ReturnStatement",
+            "value": {
+              "type": "BinaryExpression",
+              "operator": "+",
+              "left": {
+                "type": "Identifier",
+                "name": "a",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Identifier",
+                "name": "b",
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "half",
+      "return_type": "float",
+      "parameters": [
+        {
+          "type": "Parameter",
+          "param_type": "float",
+          "name": "x"
+        }
+      ],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "ReturnStatement",
+            "value": {
+              "type": "BinaryExpression",
+              "operator": "/",
+              "left": {
+                "type": "Identifier",
+                "name": "x",
+                "inferred_type": "float"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "float",
+                "value": 2.0,
+                "raw": "2.0",
+                "inferred_type": "float"
+              },
+              "inferred_type": "float"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "broken",
+      "return_type": "int",
+      "parameters": [
+        {
+          "type": "Parameter",
+          "param_type": "int",
+          "name": "n"
+        }
+      ],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "IfStatement",
+            "condition": {
+              "type": "BinaryExpression",
+              "operator": ">",
+              "left": {
+                "type": "Identifier",
+                "name": "n",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 0,
+                "raw": "0",
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "then_block": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "ReturnStatement",
+                  "value": {
+                    "type": "Literal",
+                    "literal_type": "int",
+                    "value": 1,
+                    "raw": "1",
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            },
+            "elif_branches": [],
+            "else_block": null
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "show",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "ReturnStatement",
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 5,
+              "raw": "5",
+              "inferred_type": "int"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "flag",
+      "return_type": "bool",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "ReturnStatement",
+            "value": null
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "wrong",
+      "return_type": "int",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "ReturnStatement",
+            "value": {
+              "type": "Literal",
+              "literal_type": "float",
+              "value": 2.5,
+              "raw": "2.5",
+              "inferred_type": "float"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "main",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "x",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "float",
+            "name": "y",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "FunctionCall",
+              "name": "add",
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 1,
+                  "raw": "1",
+                  "inferred_type": "int"
+                }
+              ],
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "FunctionCall",
+              "name": "add",
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 1,
+                  "raw": "1",
+                  "inferred_type": "int"
+                },
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 2,
+                  "raw": "2",
+                  "inferred_type": "int"
+                },
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 3,
+                  "raw": "3",
+                  "inferred_type": "int"
+                }
+              ],
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "FunctionCall",
+              "name": "add",
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 1,
+                  "raw": "1",
+                  "inferred_type": "int"
+                },
+                {
+                  "type": "Literal",
+                  "literal_type": "bool",
+                  "value": true,
+                  "raw": "true",
+                  "inferred_type": "bool"
+                }
+              ],
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "y",
+              "inferred_type": "float"
+            },
+            "value": {
+              "type": "FunctionCall",
+              "name": "half",
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 4,
+                  "raw": "4",
+                  "inferred_type": "int"
+                }
+              ],
+              "inferred_type": "float"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "FunctionCall",
+              "name": "show",
+              "arguments": [],
+              "inferred_type": "void"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "FunctionCall",
+              "name": "x",
+              "arguments": [],
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Identifier",
+              "name": "add",
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "FunctionCall",
+              "name": "missing",
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "literal_type": "int",
+                  "value": 1,
+                  "raw": "1",
+                  "inferred_type": "int"
+                }
+              ],
+              "inferred_type": "error"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

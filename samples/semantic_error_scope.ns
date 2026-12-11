@@ -1,0 +1,20 @@
+// Scope errors: use before declaration, duplicates, wrong scope
+int total;
+float total;                    // already declared
+
+func main() {
+    count = 1;                  // 'count' is never declared before this line
+    int count;
+    if (true) {
+        int inner;
+        inner = 2;
+    }
+    print(inner);               // 'inner' lives only inside the if block
+    helper();                   // 'helper' is declared later
+    break;                      // not inside a loop
+}
+
+func helper() {
+    int a;
+    int a;                      // already declared
+}

@@ -1,0 +1,477 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 2,
+      "column": 10,
+      "rule": "array size",
+      "code": "int data[5]",
+      "expected": "constant int > 0",
+      "found": "5",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 6,
+      "column": 10,
+      "rule": "assignment",
+      "code": "i = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 17,
+      "rule": "operator <",
+      "code": "i < 5",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 17,
+      "rule": "for condition",
+      "code": "i < 5",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 28,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 24,
+      "rule": "assignment",
+      "code": "i = i + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 7,
+      "column": 14,
+      "rule": "array index",
+      "code": "data[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 6)"
+    },
+    {
+      "line": 7,
+      "column": 14,
+      "rule": "array bounds",
+      "code": "data[i]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 6)"
+    },
+    {
+      "line": 7,
+      "column": 19,
+      "rule": "operator *",
+      "code": "i * i",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function main > for (line 6)"
+    },
+    {
+      "line": 7,
+      "column": 9,
+      "rule": "assignment",
+      "code": "data[i] = i * i",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 6)"
+    },
+    {
+      "line": 11,
+      "column": 5,
+      "rule": "assignment",
+      "code": "sum = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 5,
+      "rule": "foreach",
+      "code": "foreach (int item in data)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 12)"
+    },
+    {
+      "line": 13,
+      "column": 15,
+      "rule": "operator +",
+      "code": "sum + item",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 12)"
+    },
+    {
+      "line": 13,
+      "column": 9,
+      "rule": "assignment",
+      "code": "sum = sum + item",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 12)"
+    },
+    {
+      "line": 15,
+      "column": 5,
+      "rule": "print",
+      "code": "print(sum)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 10,
+      "rule": "assignment",
+      "code": "j = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 17,
+      "rule": "operator <",
+      "code": "j < 5",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 17,
+      "rule": "for condition",
+      "code": "j < 5",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 28,
+      "rule": "operator +",
+      "code": "j + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 24,
+      "rule": "assignment",
+      "code": "j = j + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 14,
+      "rule": "assignment",
+      "code": "i = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 25,
+      "rule": "operator -",
+      "code": "5 - j",
+      "expected": "int/float operands",
+      "found": "int - int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 25,
+      "rule": "operator -",
+      "code": "5 - j - 1",
+      "expected": "int/float operands",
+      "found": "int - int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 21,
+      "rule": "operator <",
+      "code": "i < 5 - j - 1",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 21,
+      "rule": "for condition",
+      "code": "i < 5 - j - 1",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 40,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 36,
+      "rule": "assignment",
+      "code": "i = i + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18)"
+    },
+    {
+      "line": 20,
+      "column": 22,
+      "rule": "array index",
+      "code": "data[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 20,
+      "column": 22,
+      "rule": "array bounds",
+      "code": "data[i]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 20,
+      "column": 32,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 20,
+      "column": 32,
+      "rule": "array index",
+      "code": "data[i + 1]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 20,
+      "column": 32,
+      "rule": "array bounds",
+      "code": "data[i + 1]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 20,
+      "column": 17,
+      "rule": "operator <",
+      "code": "data[i] < data[i + 1]",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 20,
+      "column": 17,
+      "rule": "if condition",
+      "code": "data[i] < data[i + 1]",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19)"
+    },
+    {
+      "line": 22,
+      "column": 28,
+      "rule": "array index",
+      "code": "data[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 22,
+      "column": 28,
+      "rule": "array bounds",
+      "code": "data[i]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 22,
+      "column": 17,
+      "rule": "assignment",
+      "code": "tmp = data[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 22,
+      "rule": "array index",
+      "code": "data[i]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 22,
+      "rule": "array bounds",
+      "code": "data[i]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 32,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 32,
+      "rule": "array index",
+      "code": "data[i + 1]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 32,
+      "rule": "array bounds",
+      "code": "data[i + 1]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 17,
+      "rule": "assignment",
+      "code": "data[i] = data[i + 1]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 24,
+      "column": 22,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 24,
+      "column": 22,
+      "rule": "array index",
+      "code": "data[i + 1]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 24,
+      "column": 22,
+      "rule": "array bounds",
+      "code": "data[i + 1]",
+      "expected": "0..4",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    },
+    {
+      "line": 24,
+      "column": 17,
+      "rule": "assignment",
+      "code": "data[i + 1] = tmp",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > for (line 18) > for (line 19) > if (line 20)"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 4,
+      "column": 5,
+      "rule": "initialization",
+      "code": "int decimal = 42",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 5,
+      "column": 5,
+      "rule": "initialization",
+      "code": "int hex = 0xFF",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 5,
+      "rule": "initialization",
+      "code": "float pi = 3.14",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 7,
+      "column": 5,
+      "rule": "initialization",
+      "code": "float big = 1.5e+3",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 8,
+      "column": 5,
+      "rule": "initialization",
+      "code": "float small = 2.0E-4",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 9,
+      "column": 5,
+      "rule": "initialization",
+      "code": "bool yes = true",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 5,
+      "rule": "initialization",
+      "code": "bool no = false",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 5,
+      "rule": "initialization",
+      "code": "char letter = 'A'",
+      "expected": "char",
+      "found": "char",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 5,
+      "rule": "initialization",
+      "code": "char newline = '\\n'",
+      "expected": "char",
+      "found": "char",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 5,
+      "rule": "initialization",
+      "code": "string text = \"tab:\\t quote:\\\" done\"",
+      "expected": "string",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 13,
+      "rule": "operator *",
+      "code": "2 * 3",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 9,
+      "rule": "operator +",
+      "code": "1 + 2 * 3",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 21,
+      "rule": "operator /",
+      "code": "4 / 2",
+      "expected": "int/float operands",
+      "found": "int / int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 21,
+      "rule": "operator %",
+      "code": "4 / 2 % 3",
+      "expected": "int and int",
+      "found": "int % int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 9,
+      "rule": "operator -",
+      "code": "1 + 2 * 3 - 4 / 2 % 3",
+      "expected": "int/float operands",
+      "found": "int - int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 5,
+      "rule": "assignment",
+      "code": "a = 1 + 2 * 3 - 4 / 2 % 3",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 17,
+      "column": 11,
+      "rule": "operator +",
+      "code": "a + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 17,
+      "column": 9,
+      "rule": "operator -",
+      "code": "-(a + 1)",
+      "expected": "int or float",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 17,
+      "column": 9,
+      "rule": "operator *",
+      "code": "-(a + 1) * 2",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "rule": "assignment",
+      "code": "a = -(a + 1) * 2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 9,
+      "rule": "operator !",
+      "code": "!yes",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 24,
+      "rule": "operator >=",
+      "code": "a >= 1",
+      "expected": "two numbers or two chars",
+      "found": "int >= int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 23,
+      "rule": "operator ==",
+      "code": "a >= 1 == true",
+      "expected": "two operands of comparable type",
+      "found": "bool == bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 17,
+      "rule": "operator &&",
+      "code": "no && a >= 1 == true",
+      "expected": "bool and bool",
+      "found": "bool && bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 9,
+      "rule": "operator ||",
+      "code": "!yes || no && a >= 1 == true",
+      "expected": "bool and bool",
+      "found": "bool || bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 5,
+      "rule": "assignment",
+      "code": "b = !yes || no && a >= 1 == true",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 9,
+      "rule": "operator !=",
+      "code": "a != 3",
+      "expected": "two operands of comparable type",
+      "found": "int != int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 19,
+      "rule": "operator <",
+      "code": "a < 10",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 9,
+      "rule": "operator &&",
+      "code": "a != 3 && a < 10",
+      "expected": "bool and bool",
+      "found": "bool && bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 29,
+      "rule": "operator >",
+      "code": "a > 20",
+      "expected": "two numbers or two chars",
+      "found": "int > int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 39,
+      "rule": "operator <=",
+      "code": "a <= 30",
+      "expected": "two numbers or two chars",
+      "found": "int <= int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 29,
+      "rule": "operator &&",
+      "code": "a > 20 && a <= 30",
+      "expected": "bool and bool",
+      "found": "bool && bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 9,
+      "rule": "operator ||",
+      "code": "a != 3 && a < 10 || a > 20 && a <= 30",
+      "expected": "bool and bool",
+      "found": "bool || bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 20,
+      "column": 5,
+      "rule": "assignment",
+      "code": "b = a != 3 && a < 10 || a > 20 && a <= 30",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 21,
+      "column": 11,
+      "rule": "operator ==",
+      "code": "a == 1",
+      "expected": "two operands of comparable type",
+      "found": "int == int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 21,
+      "column": 9,
+      "rule": "operator !",
+      "code": "!(a == 1)",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 21,
+      "column": 5,
+      "rule": "assignment",
+      "code": "b = !(a == 1)",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 3,
+      "column": 12,
+      "rule": "operator +",
+      "code": "a + b",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function add"
+    },
+    {
+      "line": 3,
+      "column": 5,
+      "rule": "return",
+      "code": "return a + b",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function add"
+    },
+    {
+      "line": 2,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int add(int a, int b)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 7,
+      "column": 12,
+      "rule": "argument count",
+      "code": "add(a, b)",
+      "expected": "2",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function average"
+    },
+    {
+      "line": 7,
+      "column": 16,
+      "rule": "argument 1 of add",
+      "code": "a",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function average"
+    },
+    {
+      "line": 7,
+      "column": 19,
+      "rule": "argument 2 of add",
+      "code": "b",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function average"
+    },
+    {
+      "line": 7,
+      "column": 12,
+      "rule": "operator /",
+      "code": "add(a, b) / 2.0",
+      "expected": "int/float operands",
+      "found": "int / float",
+      "status": "CONVERT",
+      "scope": "global > function average"
+    },
+    {
+      "line": 7,
+      "column": 5,
+      "rule": "return",
+      "code": "return add(a, b) / 2.0",
+      "expected": "float",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function average"
+    },
+    {
+      "line": 6,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "float average(int a, int b)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 11,
+      "column": 9,
+      "rule": "operator <=",
+      "code": "n <= 1",
+      "expected": "two numbers or two chars",
+      "found": "int <= int",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 11,
+      "column": 9,
+      "rule": "if condition",
+      "code": "n <= 1",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 12,
+      "column": 9,
+      "rule": "return",
+      "code": "return 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function factorial > if (line 11)"
+    },
+    {
+      "line": 14,
+      "column": 26,
+      "rule": "operator -",
+      "code": "n - 1",
+      "expected": "int/float operands",
+      "found": "int - int",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 14,
+      "column": 16,
+      "rule": "argument count",
+      "code": "factorial(n - 1)",
+      "expected": "1",
+      "found": "1",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 14,
+      "column": 26,
+      "rule": "argument 1 of factorial",
+      "code": "n - 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 14,
+      "column": 12,
+      "rule": "operator *",
+      "code": "n * factorial(n - 1)",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 14,
+      "column": 5,
+      "rule": "return",
+      "code": "return n * factorial(n - 1)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function factorial"
+    },
+    {
+      "line": 10,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int factorial(int n)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 18,
+      "column": 5,
+      "rule": "print",
+      "code": "print(\"hello from NovaScript+\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function greet"
+    },
+    {
+      "line": 23,
+      "column": 9,
+      "rule": "argument count",
+      "code": "add(3, 4)",
+      "expected": "2",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 23,
+      "column": 13,
+      "rule": "argument 1 of add",
+      "code": "3",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 23,
+      "column": 16,
+      "rule": "argument 2 of add",
+      "code": "4",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 23,
+      "column": 5,
+      "rule": "assignment",
+      "code": "x = add(3, 4)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 24,
+      "column": 11,
+      "rule": "argument count",
+      "code": "factorial(x)",
+      "expected": "1",
+      "found": "1",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 24,
+      "column": 21,
+      "rule": "argument 1 of factorial",
+      "code": "x",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 24,
+      "column": 5,
+      "rule": "print",
+      "code": "print(factorial(x))",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 25,
+      "column": 11,
+      "rule": "argument count",
+      "code": "average(10, 20)",
+      "expected": "2",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 25,
+      "column": 19,
+      "rule": "argument 1 of average",
+      "code": "10",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 25,
+      "column": 23,
+      "rule": "argument 2 of average",
+      "code": "20",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 25,
+      "column": 5,
+      "rule": "print",
+      "code": "print(average(10, 20))",
+      "expected": "any single value",
+      "found": "float",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 26,
+      "column": 5,
+      "rule": "argument count",
+      "code": "greet()",
+      "expected": "0",
+      "found": "0",
+      "status": "OK",
+      "scope": "global > function main"
+    }
+  ]
+}

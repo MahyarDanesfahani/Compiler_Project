@@ -1,0 +1,259 @@
+{
+  "type": "Program",
+  "declarations": [
+    {
+      "type": "FunctionDeclaration",
+      "name": "main",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "x",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "float",
+            "name": "y",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "bool",
+            "name": "ok",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "string",
+            "name": "name",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "y",
+              "inferred_type": "float"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 5,
+              "raw": "5",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "float",
+              "value": 2.5,
+              "raw": "2.5",
+              "inferred_type": "float"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "name",
+              "inferred_type": "string"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "char",
+              "value": "a",
+              "raw": "'a'",
+              "inferred_type": "char"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "ok",
+              "inferred_type": "bool"
+            },
+            "value": {
+              "type": "BinaryExpression",
+              "operator": "&&",
+              "left": {
+                "type": "Identifier",
+                "name": "x",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "bool",
+                "value": true,
+                "raw": "true",
+                "inferred_type": "bool"
+              },
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "ok",
+              "inferred_type": "bool"
+            },
+            "value": {
+              "type": "UnaryExpression",
+              "operator": "!",
+              "operand": {
+                "type": "Identifier",
+                "name": "x",
+                "inferred_type": "int"
+              },
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "BinaryExpression",
+              "operator": "*",
+              "left": {
+                "type": "Literal",
+                "literal_type": "string",
+                "value": "hi",
+                "raw": "\"hi\"",
+                "inferred_type": "string"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 2,
+                "raw": "2",
+                "inferred_type": "int"
+              },
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "BinaryExpression",
+              "operator": "%",
+              "left": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 7,
+                "raw": "7",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "float",
+                "value": 2.0,
+                "raw": "2.0",
+                "inferred_type": "float"
+              },
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "IfStatement",
+            "condition": {
+              "type": "Identifier",
+              "name": "x",
+              "inferred_type": "int"
+            },
+            "then_block": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "PrintStatement",
+                  "expression": {
+                    "type": "Identifier",
+                    "name": "x",
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            },
+            "elif_branches": [],
+            "else_block": null
+          },
+          {
+            "type": "WhileStatement",
+            "condition": {
+              "type": "BinaryExpression",
+              "operator": "+",
+              "left": {
+                "type": "Identifier",
+                "name": "x",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Literal",
+                "literal_type": "int",
+                "value": 1,
+                "raw": "1",
+                "inferred_type": "int"
+              },
+              "inferred_type": "int"
+            },
+            "body": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "Assignment",
+                  "target": {
+                    "type": "Identifier",
+                    "name": "x",
+                    "inferred_type": "int"
+                  },
+                  "value": {
+                    "type": "BinaryExpression",
+                    "operator": "-",
+                    "left": {
+                      "type": "Identifier",
+                      "name": "x",
+                      "inferred_type": "int"
+                    },
+                    "right": {
+                      "type": "Literal",
+                      "literal_type": "int",
+                      "value": 1,
+                      "raw": "1",
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

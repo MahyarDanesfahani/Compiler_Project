@@ -1,0 +1,77 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 2,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 2,
+      "symbols": [
+        {
+          "name": "x",
+          "kind": "variable",
+          "type": "int",
+          "line": 3,
+          "column": 5,
+          "uses": 10
+        },
+        {
+          "name": "y",
+          "kind": "variable",
+          "type": "float",
+          "line": 4,
+          "column": 5,
+          "uses": 1
+        },
+        {
+          "name": "ok",
+          "kind": "variable",
+          "type": "bool",
+          "line": 5,
+          "column": 5,
+          "uses": 2
+        },
+        {
+          "name": "name",
+          "kind": "variable",
+          "type": "string",
+          "line": 6,
+          "column": 5,
+          "uses": 1
+        }
+      ],
+      "children": [
+        {
+          "scope": "if (line 15)",
+          "kind": "block",
+          "level": 2,
+          "line": 15,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "while (line 18)",
+          "kind": "block",
+          "level": 2,
+          "line": 18,
+          "symbols": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

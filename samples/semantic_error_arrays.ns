@@ -1,0 +1,22 @@
+// Array errors: index type, bounds, wrong use
+int data[5];
+int zero[0];                    // size must be positive
+
+func main() {
+    int i;
+    float f;
+    i = 2;
+    data[0] = 1;
+    data[4] = 2;
+    data[i] = 3;                // index known only at run time
+    data[5] = 4;                // out of bounds
+    data[-1] = 5;               // out of bounds
+    data[2 * 4] = 6;            // out of bounds (constant expression)
+    data[1.5] = 7;              // index must be int
+    data[true] = 8;             // index must be int
+    i[0] = 9;                   // 'i' is not an array
+    i = data;                   // array used without an index
+    foreach (int v in i) {      // foreach needs an array
+        print(v);
+    }
+}

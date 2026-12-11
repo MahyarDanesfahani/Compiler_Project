@@ -1,0 +1,6 @@
+func main() {
+    int valid;
+    valid = 1;
+    @ valid = 2;
+    print(valid);
+}

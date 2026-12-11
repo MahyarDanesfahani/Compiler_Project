@@ -1,0 +1,21 @@
+// Type errors in assignments, operators and conditions
+func main() {
+    int x;
+    float y;
+    bool ok;
+    string name;
+
+    y = 5;                      // allowed: int -> float (warning only)
+    x = 2.5;                    // error: float -> int
+    name = 'a';                 // error: char -> string
+    ok = x && true;             // error: && needs bool and bool
+    ok = !x;                    // error: ! needs bool
+    x = "hi" * 2;               // error: arithmetic on a string
+    x = 7 % 2.0;                // error: % needs two ints
+    if (x) {                    // error: condition must be bool
+        print(x);
+    }
+    while (x + 1) {             // error: condition must be bool
+        x = x - 1;
+    }
+}

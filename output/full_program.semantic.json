@@ -1,0 +1,497 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 3,
+      "column": 12,
+      "rule": "array size",
+      "code": "int primes[50]",
+      "expected": "constant int > 0",
+      "found": "50",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 7,
+      "column": 9,
+      "rule": "operator <",
+      "code": "n < 2",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 7,
+      "column": 9,
+      "rule": "if condition",
+      "code": "n < 2",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 8,
+      "column": 9,
+      "rule": "return",
+      "code": "return false",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function isPrime > if (line 7)"
+    },
+    {
+      "line": 11,
+      "column": 10,
+      "rule": "assignment",
+      "code": "d = 2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 11,
+      "column": 17,
+      "rule": "operator *",
+      "code": "d * d",
+      "expected": "int/float operands",
+      "found": "int * int",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 11,
+      "column": 17,
+      "rule": "operator <=",
+      "code": "d * d <= n",
+      "expected": "two numbers or two chars",
+      "found": "int <= int",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 11,
+      "column": 17,
+      "rule": "for condition",
+      "code": "d * d <= n",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 11,
+      "column": 33,
+      "rule": "operator +",
+      "code": "d + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 11,
+      "column": 29,
+      "rule": "assignment",
+      "code": "d = d + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 12,
+      "column": 13,
+      "rule": "operator %",
+      "code": "n % d",
+      "expected": "int and int",
+      "found": "int % int",
+      "status": "OK",
+      "scope": "global > function isPrime > for (line 11)"
+    },
+    {
+      "line": 12,
+      "column": 13,
+      "rule": "operator ==",
+      "code": "n % d == 0",
+      "expected": "two operands of comparable type",
+      "found": "int == int",
+      "status": "OK",
+      "scope": "global > function isPrime > for (line 11)"
+    },
+    {
+      "line": 12,
+      "column": 13,
+      "rule": "if condition",
+      "code": "n % d == 0",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function isPrime > for (line 11)"
+    },
+    {
+      "line": 13,
+      "column": 13,
+      "rule": "return",
+      "code": "return false",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function isPrime > for (line 11) > if (line 12)"
+    },
+    {
+      "line": 16,
+      "column": 5,
+      "rule": "return",
+      "code": "return true",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function isPrime"
+    },
+    {
+      "line": 6,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "bool isPrime(int n)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 20,
+      "column": 9,
+      "rule": "operator >",
+      "code": "a > b",
+      "expected": "two numbers or two chars",
+      "found": "int > int",
+      "status": "OK",
+      "scope": "global > function max"
+    },
+    {
+      "line": 20,
+      "column": 9,
+      "rule": "if condition",
+      "code": "a > b",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function max"
+    },
+    {
+      "line": 21,
+      "column": 9,
+      "rule": "return",
+      "code": "return a",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function max > if (line 20)"
+    },
+    {
+      "line": 23,
+      "column": 9,
+      "rule": "return",
+      "code": "return b",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function max > else (line 22)"
+    },
+    {
+      "line": 19,
+      "column": 1,
+      "rule": "all paths return",
+      "code": "int max(int a, int b)",
+      "expected": "return on every path",
+      "found": "yes",
+      "status": "OK",
+      "scope": "global"
+    },
+    {
+      "line": 29,
+      "column": 5,
+      "rule": "assignment",
+      "code": "found = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect"
+    },
+    {
+      "line": 30,
+      "column": 10,
+      "rule": "assignment",
+      "code": "n = 2",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect"
+    },
+    {
+      "line": 30,
+      "column": 17,
+      "rule": "operator <=",
+      "code": "n <= upTo",
+      "expected": "two numbers or two chars",
+      "found": "int <= int",
+      "status": "OK",
+      "scope": "global > function collect"
+    },
+    {
+      "line": 30,
+      "column": 17,
+      "rule": "for condition",
+      "code": "n <= upTo",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function collect"
+    },
+    {
+      "line": 30,
+      "column": 32,
+      "rule": "operator +",
+      "code": "n + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function collect"
+    },
+    {
+      "line": 30,
+      "column": 28,
+      "rule": "assignment",
+      "code": "n = n + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect"
+    },
+    {
+      "line": 31,
+      "column": 13,
+      "rule": "argument count",
+      "code": "isPrime(n)",
+      "expected": "1",
+      "found": "1",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30)"
+    },
+    {
+      "line": 31,
+      "column": 21,
+      "rule": "argument 1 of isPrime",
+      "code": "n",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30)"
+    },
+    {
+      "line": 31,
+      "column": 13,
+      "rule": "if condition",
+      "code": "isPrime(n)",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30)"
+    },
+    {
+      "line": 32,
+      "column": 20,
+      "rule": "array index",
+      "code": "primes[found]",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30) > if (line 31)"
+    },
+    {
+      "line": 32,
+      "column": 20,
+      "rule": "array bounds",
+      "code": "primes[found]",
+      "expected": "0..49",
+      "found": "run-time value",
+      "status": "RUNTIME",
+      "scope": "global > function collect > for (line 30) > if (line 31)"
+    },
+    {
+      "line": 32,
+      "column": 13,
+      "rule": "assignment",
+      "code": "primes[found] = n",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30) > if (line 31)"
+    },
+    {
+      "line": 33,
+      "column": 21,
+      "rule": "operator +",
+      "code": "found + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30) > if (line 31)"
+    },
+    {
+      "line": 33,
+      "column": 13,
+      "rule": "assignment",
+      "code": "found = found + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function collect > for (line 30) > if (line 31)"
+    },
+    {
+      "line": 39,
+      "column": 5,
+      "rule": "print",
+      "code": "print(\"Enter a limit:\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 40,
+      "column": 5,
+      "rule": "input",
+      "code": "input(limit)",
+      "expected": "variable",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 41,
+      "column": 5,
+      "rule": "argument count",
+      "code": "collect(limit)",
+      "expected": "1",
+      "found": "1",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 41,
+      "column": 13,
+      "rule": "argument 1 of collect",
+      "code": "limit",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 43,
+      "column": 5,
+      "rule": "assignment",
+      "code": "best = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 44,
+      "column": 5,
+      "rule": "foreach",
+      "code": "foreach (int p in primes)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 44)"
+    },
+    {
+      "line": 45,
+      "column": 16,
+      "rule": "argument count",
+      "code": "max(best, p)",
+      "expected": "2",
+      "found": "2",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 44)"
+    },
+    {
+      "line": 45,
+      "column": 20,
+      "rule": "argument 1 of max",
+      "code": "best",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 44)"
+    },
+    {
+      "line": 45,
+      "column": 26,
+      "rule": "argument 2 of max",
+      "code": "p",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 44)"
+    },
+    {
+      "line": 45,
+      "column": 9,
+      "rule": "assignment",
+      "code": "best = max(best, p)",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > foreach (line 44)"
+    },
+    {
+      "line": 47,
+      "column": 5,
+      "rule": "print",
+      "code": "print(\"largest prime found:\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 48,
+      "column": 5,
+      "rule": "print",
+      "code": "print(best)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 51,
+      "column": 9,
+      "rule": "assignment",
+      "code": "scoped = found",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > block (line 49)"
+    },
+    {
+      "line": 52,
+      "column": 9,
+      "rule": "print",
+      "code": "print(scoped)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > block (line 49)"
+    }
+  ]
+}

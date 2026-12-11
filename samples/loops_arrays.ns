@@ -1,0 +1,28 @@
+// for, foreach and arrays
+int data[5];
+
+func main() {
+    int i;
+    for (i = 0; i < 5; i = i + 1) {
+        data[i] = i * i;
+    }
+
+    int sum;
+    sum = 0;
+    foreach (int item in data) {
+        sum = sum + item;
+    }
+    print(sum);
+
+    int j;
+    for (j = 0; j < 5; j = j + 1) {
+        for (i = 0; i < 5 - j - 1; i = i + 1) {
+            if (data[i] < data[i + 1]) {
+                int tmp;
+                tmp = data[i];
+                data[i] = data[i + 1];
+                data[i + 1] = tmp;
+            }
+        }
+    }
+}

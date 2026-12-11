@@ -1,0 +1,39 @@
+// Function errors: arguments and return type
+func int add(int a, int b) {
+    return a + b;
+}
+
+func float half(float x) {
+    return x / 2.0;
+}
+
+func int broken(int n) {
+    if (n > 0) {
+        return 1;
+    }
+}                               // error: not every path returns
+
+func show() {
+    return 5;                   // error: void function returns a value
+}
+
+func bool flag() {
+    return;                     // error: missing value
+}
+
+func int wrong() {
+    return 2.5;                 // error: float returned from an int function
+}
+
+func main() {
+    int x;
+    float y;
+    x = add(1);                 // too few arguments
+    x = add(1, 2, 3);           // too many arguments
+    x = add(1, true);           // wrong argument type
+    y = half(4);                // wrong argument type: int given, float wanted
+    x = show();                 // void used as a value
+    x = x();                    // not a function
+    x = add;                    // function used as a variable
+    missing(1);                 // not declared
+}

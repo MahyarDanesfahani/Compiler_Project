@@ -1,0 +1,122 @@
+{
+  "scope": "global",
+  "kind": "global",
+  "level": 0,
+  "line": 1,
+  "symbols": [
+    {
+      "name": "data",
+      "kind": "array",
+      "type": "int",
+      "line": 2,
+      "column": 1,
+      "uses": 8,
+      "size": 5
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "type": "void",
+      "line": 4,
+      "column": 1,
+      "uses": 0,
+      "parameters": []
+    }
+  ],
+  "children": [
+    {
+      "scope": "function main",
+      "kind": "function",
+      "level": 1,
+      "line": 4,
+      "symbols": [
+        {
+          "name": "i",
+          "kind": "variable",
+          "type": "int",
+          "line": 5,
+          "column": 5,
+          "uses": 17
+        },
+        {
+          "name": "sum",
+          "kind": "variable",
+          "type": "int",
+          "line": 10,
+          "column": 5,
+          "uses": 4
+        },
+        {
+          "name": "j",
+          "kind": "variable",
+          "type": "int",
+          "line": 17,
+          "column": 5,
+          "uses": 5
+        }
+      ],
+      "children": [
+        {
+          "scope": "for (line 6)",
+          "kind": "block",
+          "level": 2,
+          "line": 6,
+          "symbols": [],
+          "children": []
+        },
+        {
+          "scope": "foreach (line 12)",
+          "kind": "block",
+          "level": 2,
+          "line": 12,
+          "symbols": [
+            {
+              "name": "item",
+              "kind": "variable",
+              "type": "int",
+              "line": 12,
+              "column": 5,
+              "uses": 1
+            }
+          ],
+          "children": []
+        },
+        {
+          "scope": "for (line 18)",
+          "kind": "block",
+          "level": 2,
+          "line": 18,
+          "symbols": [],
+          "children": [
+            {
+              "scope": "for (line 19)",
+              "kind": "block",
+              "level": 3,
+              "line": 19,
+              "symbols": [],
+              "children": [
+                {
+                  "scope": "if (line 20)",
+                  "kind": "block",
+                  "level": 4,
+                  "line": 20,
+                  "symbols": [
+                    {
+                      "name": "tmp",
+                      "kind": "variable",
+                      "type": "int",
+                      "line": 21,
+                      "column": 17,
+                      "uses": 2
+                    }
+                  ],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

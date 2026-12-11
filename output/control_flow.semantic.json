@@ -1,0 +1,227 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "type_checks": [
+    {
+      "line": 4,
+      "column": 5,
+      "rule": "input",
+      "code": "input(score)",
+      "expected": "variable",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 9,
+      "rule": "operator >=",
+      "code": "score >= 90",
+      "expected": "two numbers or two chars",
+      "found": "int >= int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 6,
+      "column": 9,
+      "rule": "if condition",
+      "code": "score >= 90",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 7,
+      "column": 9,
+      "rule": "print",
+      "code": "print(\"A\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main > if (line 6)"
+    },
+    {
+      "line": 8,
+      "column": 13,
+      "rule": "operator >=",
+      "code": "score >= 80",
+      "expected": "two numbers or two chars",
+      "found": "int >= int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 8,
+      "column": 13,
+      "rule": "elif condition",
+      "code": "score >= 80",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 9,
+      "column": 9,
+      "rule": "print",
+      "code": "print(\"B\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main > elif (line 8)"
+    },
+    {
+      "line": 10,
+      "column": 13,
+      "rule": "operator >=",
+      "code": "score >= 70",
+      "expected": "two numbers or two chars",
+      "found": "int >= int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 13,
+      "rule": "elif condition",
+      "code": "score >= 70",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 9,
+      "rule": "print",
+      "code": "print(\"C\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main > elif (line 10)"
+    },
+    {
+      "line": 13,
+      "column": 9,
+      "rule": "print",
+      "code": "print(\"F\")",
+      "expected": "any single value",
+      "found": "string",
+      "status": "OK",
+      "scope": "global > function main > else (line 12)"
+    },
+    {
+      "line": 17,
+      "column": 5,
+      "rule": "assignment",
+      "code": "i = 0",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 12,
+      "rule": "operator <",
+      "code": "i < 100",
+      "expected": "two numbers or two chars",
+      "found": "int < int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 12,
+      "rule": "while condition",
+      "code": "i < 100",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 13,
+      "rule": "operator +",
+      "code": "i + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 9,
+      "rule": "assignment",
+      "code": "i = i + 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 20,
+      "column": 13,
+      "rule": "operator %",
+      "code": "i % 2",
+      "expected": "int and int",
+      "found": "int % int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 20,
+      "column": 13,
+      "rule": "operator ==",
+      "code": "i % 2 == 0",
+      "expected": "two operands of comparable type",
+      "found": "int == int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 20,
+      "column": 13,
+      "rule": "if condition",
+      "code": "i % 2 == 0",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 23,
+      "column": 13,
+      "rule": "operator >",
+      "code": "i > 15",
+      "expected": "two numbers or two chars",
+      "found": "int > int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 23,
+      "column": 13,
+      "rule": "if condition",
+      "code": "i > 15",
+      "expected": "bool",
+      "found": "bool",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 26,
+      "column": 9,
+      "rule": "print",
+      "code": "print(i)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    }
+  ]
+}

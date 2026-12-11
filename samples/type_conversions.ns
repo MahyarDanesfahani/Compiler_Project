@@ -1,0 +1,38 @@
+// A correct program for the semantic phase:
+// int -> float conversion, nested scopes, shadowing and array checks
+float average;
+int scores[4];
+
+func float mean(float total, int count) {
+    float n = count;                 // int -> float (allowed)
+    return total / n;
+}
+
+func int sumScores() {
+    int sum = 0;
+    int i;
+    for (i = 0; i < 4; i = i + 1) {
+        sum = sum + scores[i];       // index checked at run time
+    }
+    return sum;
+}
+
+func main() {
+    scores[0] = 18;
+    scores[1] = 15;
+    scores[2] = 20;
+    scores[3] = 17;                  // all indexes inside 0..3
+
+    float total = sumScores();       // int -> float (allowed)
+    average = mean(total, 4);
+
+    bool passed = average >= 10 && !(total == 0);
+    if (passed) {
+        string average = "passed";   // hides the global 'average' in this block
+        print(average);
+    } else {
+        char grade = 'F';
+        print(grade);
+    }
+    print(average + 1);              // the global float again
+}

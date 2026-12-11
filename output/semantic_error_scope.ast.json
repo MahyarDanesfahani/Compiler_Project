@@ -1,0 +1,136 @@
+{
+  "type": "Program",
+  "declarations": [
+    {
+      "type": "VariableDeclaration",
+      "var_type": "int",
+      "name": "total",
+      "array_size": null,
+      "initializer": null
+    },
+    {
+      "type": "VariableDeclaration",
+      "var_type": "float",
+      "name": "total",
+      "array_size": null,
+      "initializer": null
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "main",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "Assignment",
+            "target": {
+              "type": "Identifier",
+              "name": "count",
+              "inferred_type": "error"
+            },
+            "value": {
+              "type": "Literal",
+              "literal_type": "int",
+              "value": 1,
+              "raw": "1",
+              "inferred_type": "int"
+            }
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "count",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "IfStatement",
+            "condition": {
+              "type": "Literal",
+              "literal_type": "bool",
+              "value": true,
+              "raw": "true",
+              "inferred_type": "bool"
+            },
+            "then_block": {
+              "type": "Block",
+              "statements": [
+                {
+                  "type": "VariableDeclaration",
+                  "var_type": "int",
+                  "name": "inner",
+                  "array_size": null,
+                  "initializer": null
+                },
+                {
+                  "type": "Assignment",
+                  "target": {
+                    "type": "Identifier",
+                    "name": "inner",
+                    "inferred_type": "int"
+                  },
+                  "value": {
+                    "type": "Literal",
+                    "literal_type": "int",
+                    "value": 2,
+                    "raw": "2",
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            },
+            "elif_branches": [],
+            "else_block": null
+          },
+          {
+            "type": "PrintStatement",
+            "expression": {
+              "type": "Identifier",
+              "name": "inner",
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "FunctionCall",
+              "name": "helper",
+              "arguments": [],
+              "inferred_type": "error"
+            }
+          },
+          {
+            "type": "BreakStatement"
+          }
+        ]
+      }
+    },
+    {
+      "type": "FunctionDeclaration",
+      "name": "helper",
+      "return_type": "void",
+      "parameters": [],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "a",
+            "array_size": null,
+            "initializer": null
+          },
+          {
+            "type": "VariableDeclaration",
+            "var_type": "int",
+            "name": "a",
+            "array_size": null,
+            "initializer": null
+          }
+        ]
+      }
+    }
+  ]
+}

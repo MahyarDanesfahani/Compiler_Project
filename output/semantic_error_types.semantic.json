@@ -1,0 +1,211 @@
+{
+  "ok": false,
+  "errors": [
+    {
+      "line": 9,
+      "column": 5,
+      "message": "cannot assign to 'x': expected int, found float",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 10,
+      "column": 5,
+      "message": "cannot assign to 'name': expected string, found char",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 11,
+      "column": 10,
+      "message": "operator '&&' needs bool and bool, found int and bool",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 12,
+      "column": 10,
+      "message": "operator '!' needs a bool operand, found int",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 13,
+      "column": 9,
+      "message": "operator '*' needs int/float operands, found string and int",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 14,
+      "column": 9,
+      "message": "operator '%' needs int and int, found int and float",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 15,
+      "column": 9,
+      "message": "condition of 'if' must be bool, found int",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    },
+    {
+      "line": 18,
+      "column": 12,
+      "message": "condition of 'while' must be bool, found int",
+      "category": "type",
+      "severity": "error",
+      "length": 1
+    }
+  ],
+  "warnings": [
+    {
+      "line": 8,
+      "column": 5,
+      "message": "implicit conversion from int to float in 'y = 5'",
+      "category": "type",
+      "severity": "warning",
+      "length": 1
+    }
+  ],
+  "type_checks": [
+    {
+      "line": 8,
+      "column": 5,
+      "rule": "assignment",
+      "code": "y = 5",
+      "expected": "float",
+      "found": "int",
+      "status": "CONVERT",
+      "scope": "global > function main"
+    },
+    {
+      "line": 9,
+      "column": 5,
+      "rule": "assignment",
+      "code": "x = 2.5",
+      "expected": "int",
+      "found": "float",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 10,
+      "column": 5,
+      "rule": "assignment",
+      "code": "name = 'a'",
+      "expected": "string",
+      "found": "char",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 11,
+      "column": 10,
+      "rule": "operator &&",
+      "code": "x && true",
+      "expected": "bool and bool",
+      "found": "int && bool",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 12,
+      "column": 10,
+      "rule": "operator !",
+      "code": "!x",
+      "expected": "bool",
+      "found": "int",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 13,
+      "column": 9,
+      "rule": "operator *",
+      "code": "\"hi\" * 2",
+      "expected": "int/float operands",
+      "found": "string * int",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 14,
+      "column": 9,
+      "rule": "operator %",
+      "code": "7 % 2.0",
+      "expected": "int and int",
+      "found": "int % float",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 15,
+      "column": 9,
+      "rule": "if condition",
+      "code": "x",
+      "expected": "bool",
+      "found": "int",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 16,
+      "column": 9,
+      "rule": "print",
+      "code": "print(x)",
+      "expected": "any single value",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > if (line 15)"
+    },
+    {
+      "line": 18,
+      "column": 12,
+      "rule": "operator +",
+      "code": "x + 1",
+      "expected": "int/float operands",
+      "found": "int + int",
+      "status": "OK",
+      "scope": "global > function main"
+    },
+    {
+      "line": 18,
+      "column": 12,
+      "rule": "while condition",
+      "code": "x + 1",
+      "expected": "bool",
+      "found": "int",
+      "status": "ERROR",
+      "scope": "global > function main"
+    },
+    {
+      "line": 19,
+      "column": 13,
+      "rule": "operator -",
+      "code": "x - 1",
+      "expected": "int/float operands",
+      "found": "int - int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    },
+    {
+      "line": 19,
+      "column": 9,
+      "rule": "assignment",
+      "code": "x = x - 1",
+      "expected": "int",
+      "found": "int",
+      "status": "OK",
+      "scope": "global > function main > while (line 18)"
+    }
+  ]
+}

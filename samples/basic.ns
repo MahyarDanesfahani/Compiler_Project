@@ -1,0 +1,16 @@
+// Global variables, arrays, arithmetic and print
+int count;
+float rate;
+int numbers[10];
+bool ready;
+string title;
+
+func main() {
+    count = 10;
+    rate = 2.5;
+    ready = true;
+    title = "NovaScript+";
+    int total = count * 2 + 5;
+    print(total);
+    print(title);
+}

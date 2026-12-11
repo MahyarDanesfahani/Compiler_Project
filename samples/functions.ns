@@ -1,0 +1,27 @@
+// Functions: parameters, return types, calls, recursion
+func int add(int a, int b) {
+    return a + b;
+}
+
+func float average(int a, int b) {
+    return add(a, b) / 2.0;
+}
+
+func int factorial(int n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+func greet() {
+    print("hello from NovaScript+");
+}
+
+func main() {
+    int x;
+    x = add(3, 4);
+    print(factorial(x));
+    print(average(10, 20));
+    greet();
+}

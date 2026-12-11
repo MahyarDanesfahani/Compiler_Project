@@ -1,0 +1,28 @@
+// if / elif / else, while, break and continue
+func main() {
+    int score;
+    input(score);
+
+    if (score >= 90) {
+        print("A");
+    } elif (score >= 80) {
+        print("B");
+    } elif (score >= 70) {
+        print("C");
+    } else {
+        print("F");
+    }
+
+    int i;
+    i = 0;
+    while (i < 100) {
+        i = i + 1;
+        if (i % 2 == 0) {
+            continue;
+        }
+        if (i > 15) {
+            break;
+        }
+        print(i);
+    }
+}
